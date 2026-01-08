@@ -1,0 +1,72 @@
+D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DL_fsm_task2_a
+
+Top level modules:
+	DL_fsm_task2_a
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_task1_task2_task3_Integration
+
+Top level modules:
+	tb_task1_task2_task3_Integration
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DL_fsm_task3
+
+Top level modules:
+	DL_fsm_task3
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DL_fsm_task2_b
+
+Top level modules:
+	DL_fsm_task2_b
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_DL_fsm_task1
+
+Top level modules:
+	tb_DL_fsm_task1
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DL_task1_task2_task3_Integration
+-- Compiling module task1_task2_task3_Integration
+
+Top level modules:
+	DL_task1_task2_task3_Integration
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_DL_fsm_task2_a
+
+Top level modules:
+	tb_DL_fsm_task2_a
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module DL_fsm_task1
+
+Top level modules:
+	DL_fsm_task1
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_DL_fsm_task2_b
+
+Top level modules:
+	tb_DL_fsm_task2_b
+
+} {} {}} D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv {1 {vlog -work work -sv -stats=none D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module tb_DL_fsm_task3
+
+Top level modules:
+	tb_DL_fsm_task3
+
+} {} {}}

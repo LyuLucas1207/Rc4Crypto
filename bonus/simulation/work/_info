@@ -1,0 +1,285 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/Quartus
+vDL_fsm_task1
+Z0 DXx6 sv_std 3 std 0 22 AD7iAPLo6nTIKk<N0eo=D3
+Z1 !s110 1718522254
+!i10b 1
+!s100 EU_4V4fSZKS@1z?LHTN5X1
+IlS_5L@7]]<ZdCMBfje;Fj3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+!s105 DL_fsm_task1_sv_unit
+S1
+Z3 dD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation
+w1718486144
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv
+L0 3
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z5 !s108 1718522254.000000
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task1.sv|
+!i113 1
+Z6 o-work work -sv
+Z7 tCvgOpt 0
+n@d@l_fsm_task1
+vDL_fsm_task2_a
+R0
+R1
+!i10b 1
+!s100 BhhOQMRbUzn;?^g[LV3ZF0
+Il_lb=B^z9mZoT>T?n?6g93
+R2
+!s105 DL_fsm_task2_a_sv_unit
+S1
+R3
+w1718485758
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv
+L0 6
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_a.sv|
+!i113 1
+R6
+R7
+n@d@l_fsm_task2_a
+vDL_fsm_task2_b
+R0
+R1
+!i10b 1
+!s100 Un[C]XdbLNZ6=jT0FFh4d3
+I_40:7o[4@=6eE5SYZF6Uj1
+R2
+!s105 DL_fsm_task2_b_sv_unit
+S1
+R3
+w1718519729
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task2_b.sv|
+!i113 1
+R6
+R7
+n@d@l_fsm_task2_b
+vDL_fsm_task3
+R0
+R1
+!i10b 1
+!s100 ]ZhJ_gb<IET8^UMS12kW82
+I?W5_SDfNR1VmkiJha9RbD1
+R2
+!s105 DL_fsm_task3_sv_unit
+S1
+R3
+w1718520840
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv
+L0 4
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_fsm_task3.sv|
+!i113 1
+R6
+R7
+n@d@l_fsm_task3
+vDL_task1_task2_task3_Integration
+R0
+R1
+!i10b 1
+!s100 6Ch^CnT<`ekBV8PN^A7]51
+IIM2Qkgl`_9Of_f;6z6FS_2
+R2
+Z8 !s105 DL_task1_task2_task3_Integration_sv_unit
+S1
+R3
+Z9 w1718521956
+Z10 8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv
+Z11 FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+Z12 !s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv|
+Z13 !s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/lab4_template_de1soc/DL_task1_task2_task3_Integration.sv|
+!i113 1
+R6
+R7
+n@d@l_task1_task2_task3_@integration
+vtask1_task2_task3_Integration
+R0
+R1
+!i10b 1
+!s100 mUDK@K2ca=T^FZKD1kk3i2
+I6VSNR7ElZHlQ_^Zo05>lX1
+R2
+R8
+S1
+R3
+R9
+R10
+R11
+L0 181
+R4
+r1
+!s85 0
+31
+R5
+R12
+R13
+!i113 1
+R6
+R7
+ntask1_task2_task3_@integration
+vtb_DL_fsm_task1
+R0
+R1
+!i10b 1
+!s100 S_Bc0mb2GnjIZQURRTk222
+ILP@?>H8K]iGHa0zW1zT0N0
+R2
+!s105 tb_DL_fsm_task1_sv_unit
+S1
+R3
+w1718485819
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task1.sv|
+!i113 1
+R6
+R7
+ntb_@d@l_fsm_task1
+vtb_DL_fsm_task2_a
+R0
+R1
+!i10b 1
+!s100 bWzcX7;NUcUTz_dmVj9Nb2
+IYQF60A2zcS^C0RQhRh?2W2
+R2
+!s105 tb_DL_fsm_task2_a_sv_unit
+S1
+R3
+w1718488248
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv
+L0 3
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_a.sv|
+!i113 1
+R6
+R7
+ntb_@d@l_fsm_task2_a
+vtb_DL_fsm_task2_b
+R0
+R1
+!i10b 1
+!s100 F^Wm0=N]j;maH1EmMZdaV0
+I]^g[26SDfnjJ>mNQaGXPG3
+R2
+!s105 tb_DL_fsm_task2_b_sv_unit
+S1
+R3
+w1718492545
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task2_b.sv|
+!i113 1
+R6
+R7
+ntb_@d@l_fsm_task2_b
+vtb_DL_fsm_task3
+R0
+R1
+!i10b 1
+!s100 G_d:b;]9MYYKMV1i`7E1@0
+IPh[=<lc?3QgCUOYZ78GkF1
+R2
+!s105 tb_DL_fsm_task3_sv_unit
+S1
+R3
+w1718519482
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_DL_fsm_task3.sv|
+!i113 1
+R6
+R7
+ntb_@d@l_fsm_task3
+vtb_task1_task2_task3_Integration
+R0
+R1
+!i10b 1
+!s100 Y8[08k0?JDz@C>WFKgKZ33
+IURRlFTcG=ZUd2>@HLcMk62
+R2
+!s105 tb_task1_task2_task3_Integration_sv_unit
+S1
+R3
+w1718522246
+8D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv
+FD:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv
+L0 1
+R4
+r1
+!s85 0
+31
+R5
+!s107 D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv|
+!s90 -reportprogress|300|-work|work|-sv|-stats=none|D:/cpen311lab/Dennis_Wang_12317228_Lucas_Lyu_30349559_lab_4/simulation/tb_task1_task2_task3_Integration.sv|
+!i113 1
+R6
+R7
+ntb_task1_task2_task3_@integration
